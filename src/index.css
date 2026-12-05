@@ -1,6 +1,8 @@
 @import "tailwindcss";
-/* Images never hold class names; skipping them keeps Tailwind's file scan (and its cache) to source code. */
+/* Images, fonts and icons never hold class names; skipping them keeps Tailwind's file scan (and its
+   cache) to source code, so deleting an asset can't break the dev server's CSS. */
 @source not "./assets";
+@source not "../public";
 @import "./styles/fonts.css";
 @import "./styles/tokens.css";
 
