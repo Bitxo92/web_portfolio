@@ -1,0 +1,746 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T14:00:00+00:00",
+  "title": "Design System: Alejandro Patiño Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "bg-base": {
+        "role": "neutral",
+        "displayName": "Night Base",
+        "canonical": "#07061a",
+        "oklch": "oklch(13.9% 0.043 282.0)",
+        "tonalRamp": [
+          "#0a0b11",
+          "#232430",
+          "#3f4053",
+          "#5d5f79",
+          "#7e809c",
+          "#a0a2bf",
+          "#c5c7de",
+          "#ecedfd"
+        ]
+      },
+      "bg-elevated": {
+        "role": "neutral",
+        "displayName": "Night Raised",
+        "canonical": "#120d30",
+        "oklch": "oklch(19.1% 0.067 284.6)",
+        "tonalRamp": [
+          "#0a0a13",
+          "#232336",
+          "#3f3e5c",
+          "#5d5c86",
+          "#7d7da9",
+          "#a0a0cc",
+          "#c5c5e8",
+          "#ebecff"
+        ]
+      },
+      "border-subtle": {
+        "role": "neutral",
+        "displayName": "Dusk Hairline",
+        "canonical": "#2e2858",
+        "oklch": "oklch(31.1% 0.083 286.2)",
+        "tonalRamp": [
+          "#0a0915",
+          "#232239",
+          "#3f3d62",
+          "#5d5a8e",
+          "#7e7bb2",
+          "#a09ed5",
+          "#c5c4f0",
+          "#ebebff"
+        ]
+      },
+      "sky-indigo": {
+        "role": "neutral",
+        "displayName": "Sky Indigo",
+        "canonical": "#0d0a2c",
+        "oklch": "oklch(17.5% 0.066 281.1)",
+        "tonalRamp": [
+          "#0a0a13",
+          "#222336",
+          "#3d3f5c",
+          "#5a5d86",
+          "#7b7eaa",
+          "#9da1cc",
+          "#c3c6e9",
+          "#eaecff"
+        ]
+      },
+      "sky-violet": {
+        "role": "neutral",
+        "displayName": "Sky Violet",
+        "canonical": "#170b38",
+        "oklch": "oklch(20.1% 0.082 289.0)",
+        "tonalRamp": [
+          "#0b0915",
+          "#242139",
+          "#413c61",
+          "#60598c",
+          "#817ab1",
+          "#a39dd4",
+          "#c7c3ee",
+          "#edebff"
+        ]
+      },
+      "sky-midnight": {
+        "role": "neutral",
+        "displayName": "Sky Midnight",
+        "canonical": "#0b0b2b",
+        "oklch": "oklch(17.4% 0.063 277.6)",
+        "tonalRamp": [
+          "#090a13",
+          "#212435",
+          "#3c405b",
+          "#585e85",
+          "#797fa8",
+          "#9ba2cb",
+          "#c1c7e8",
+          "#e9edff"
+        ]
+      },
+      "sky-plum": {
+        "role": "neutral",
+        "displayName": "Sky Plum",
+        "canonical": "#150a33",
+        "oklch": "oklch(19.1% 0.076 289.5)",
+        "tonalRamp": [
+          "#0b0914",
+          "#252237",
+          "#413d5f",
+          "#605a89",
+          "#817bad",
+          "#a39ed0",
+          "#c8c4ec",
+          "#edebff"
+        ]
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Starlight",
+        "canonical": "#f5f3ff",
+        "oklch": "oklch(96.9% 0.016 293.8)",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#252429",
+          "#424148",
+          "#61606a",
+          "#82818b",
+          "#a5a3ae",
+          "#c9c8d0",
+          "#eeedf3"
+        ]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Lavender Mist",
+        "canonical": "#b9b5dd",
+        "oklch": "oklch(79.0% 0.056 289.6)",
+        "tonalRamp": [
+          "#0b0a12",
+          "#252333",
+          "#413e57",
+          "#605c7f",
+          "#817da2",
+          "#a4a0c5",
+          "#c8c5e3",
+          "#eeecff"
+        ]
+      },
+      "text-muted": {
+        "role": "neutral",
+        "displayName": "Dim Lavender",
+        "canonical": "#7e7aa8",
+        "oklch": "oklch(60.1% 0.069 288.1)",
+        "tonalRamp": [
+          "#0b0a13",
+          "#242236",
+          "#403d5d",
+          "#5f5b86",
+          "#807caa",
+          "#a29fcd",
+          "#c7c5e9",
+          "#edebff"
+        ]
+      },
+      "neon-violet": {
+        "role": "primary",
+        "displayName": "Neon Violet",
+        "canonical": "#a855f7",
+        "oklch": "oklch(62.7% 0.233 303.9)",
+        "tonalRamp": [
+          "#120222",
+          "#330954",
+          "#58168b",
+          "#7f24c7",
+          "#a24ef0",
+          "#c478ff",
+          "#e1abff",
+          "#ffdbff"
+        ]
+      },
+      "neon-violet-soft": {
+        "role": "primary",
+        "displayName": "Violet Haze",
+        "canonical": "#c084fc",
+        "oklch": "oklch(72.2% 0.177 305.5)",
+        "tonalRamp": [
+          "#11041c",
+          "#301548",
+          "#532879",
+          "#7a3dae",
+          "#9c60d5",
+          "#bf86f8",
+          "#ddb3ff",
+          "#fde0ff"
+        ]
+      },
+      "neon-violet-core": {
+        "role": "primary",
+        "displayName": "Violet Core",
+        "canonical": "#f3e2ff",
+        "oklch": "oklch(93.5% 0.043 311.5)",
+        "tonalRamp": [
+          "#0d0a0f",
+          "#29222d",
+          "#483d4f",
+          "#695b73",
+          "#8b7b95",
+          "#ad9eb8",
+          "#d0c4d8",
+          "#f3ebf9"
+        ]
+      },
+      "neon-cyan": {
+        "role": "secondary",
+        "displayName": "Neon Cyan",
+        "canonical": "#22d3ee",
+        "oklch": "oklch(79.7% 0.134 211.5)",
+        "tonalRamp": [
+          "#000f15",
+          "#002d39",
+          "#004f61",
+          "#00738c",
+          "#0096b0",
+          "#00bad3",
+          "#76daee",
+          "#bafbff"
+        ]
+      },
+      "neon-cyan-core": {
+        "role": "secondary",
+        "displayName": "Cyan Core",
+        "canonical": "#ddfbff",
+        "oklch": "oklch(96.8% 0.032 206.4)",
+        "tonalRamp": [
+          "#070c0d",
+          "#1c2729",
+          "#334648",
+          "#4d676a",
+          "#6d888c",
+          "#90abae",
+          "#b9ced1",
+          "#e3f2f4"
+        ]
+      },
+      "neon-pink": {
+        "role": "tertiary",
+        "displayName": "Neon Pink",
+        "canonical": "#ec4899",
+        "oklch": "oklch(65.6% 0.212 354.3)",
+        "tonalRamp": [
+          "#1d000d",
+          "#4a0028",
+          "#7b0047",
+          "#b10069",
+          "#da368a",
+          "#ff63ad",
+          "#ff9ccf",
+          "#ffd1f3"
+        ]
+      },
+      "neon-pink-core": {
+        "role": "tertiary",
+        "displayName": "Pink Core",
+        "canonical": "#ffe0f0",
+        "oklch": "oklch(93.7% 0.040 345.4)",
+        "tonalRamp": [
+          "#0f090c",
+          "#2d2127",
+          "#4e3c46",
+          "#725866",
+          "#957988",
+          "#b89caa",
+          "#d8c2cd",
+          "#f9e9f1"
+        ]
+      },
+      "tube-violet": {
+        "role": "primary",
+        "displayName": "Tube Violet",
+        "canonical": "#b347ff",
+        "oklch": "oklch(63.0% 0.259 307.1)",
+        "tonalRamp": [
+          "#140024",
+          "#370057",
+          "#5e0090",
+          "#8800ce",
+          "#ac3ef7",
+          "#ce6dff",
+          "#eaa4ff",
+          "#ffd7ff"
+        ]
+      },
+      "tube-cyan": {
+        "role": "secondary",
+        "displayName": "Tube Cyan",
+        "canonical": "#00e1ff",
+        "oklch": "oklch(83.5% 0.145 211.7)",
+        "tonalRamp": [
+          "#000f16",
+          "#002d3a",
+          "#004f63",
+          "#00748f",
+          "#0097b4",
+          "#00bbd7",
+          "#6cdcf1",
+          "#b5fcff"
+        ]
+      },
+      "tube-pink": {
+        "role": "tertiary",
+        "displayName": "Tube Pink",
+        "canonical": "#ff2d95",
+        "oklch": "oklch(66.5% 0.249 357.3)",
+        "tonalRamp": [
+          "#20000b",
+          "#500025",
+          "#850043",
+          "#be0062",
+          "#e90083",
+          "#ff4ea6",
+          "#ff92ca",
+          "#ffcbef"
+        ]
+      },
+      "brand-email": {
+        "role": "channel",
+        "displayName": "Email Coral",
+        "canonical": "#ff5c7a",
+        "oklch": "oklch(69.7% 0.198 12.9)",
+        "tonalRamp": [
+          "#1e0005",
+          "#4b0116",
+          "#7e022b",
+          "#b40441",
+          "#de3c60",
+          "#ff6983",
+          "#ffa0ae",
+          "#ffd4dc"
+        ]
+      },
+      "brand-email-core": {
+        "role": "channel",
+        "displayName": "Email Core",
+        "canonical": "#ffd9e0",
+        "oklch": "oklch(91.9% 0.043 5.5)",
+        "tonalRamp": [
+          "#10090a",
+          "#2f2023",
+          "#523b3f",
+          "#77575e",
+          "#9a787e",
+          "#bd9ba1",
+          "#dcc1c6",
+          "#fce9ec"
+        ]
+      },
+      "brand-linkedin": {
+        "role": "channel",
+        "displayName": "LinkedIn Blue",
+        "canonical": "#3b9bff",
+        "oklch": "oklch(68.2% 0.172 252.6)",
+        "tonalRamp": [
+          "#000b20",
+          "#00244f",
+          "#004184",
+          "#0060bd",
+          "#1d83e5",
+          "#4fa8ff",
+          "#8cceff",
+          "#c6f3ff"
+        ]
+      },
+      "brand-linkedin-core": {
+        "role": "channel",
+        "displayName": "LinkedIn Core",
+        "canonical": "#dcebff",
+        "oklch": "oklch(93.5% 0.032 255.6)",
+        "tonalRamp": [
+          "#090b0f",
+          "#20262d",
+          "#3a434f",
+          "#566273",
+          "#768495",
+          "#99a6b8",
+          "#c0cad8",
+          "#e8eff9"
+        ]
+      },
+      "brand-github": {
+        "role": "channel",
+        "displayName": "GitHub Teal",
+        "canonical": "#40e0d0",
+        "oklch": "oklch(82.2% 0.131 185.1)",
+        "tonalRamp": [
+          "#00100d",
+          "#002f29",
+          "#005249",
+          "#00776b",
+          "#009b8d",
+          "#10beaf",
+          "#7bded1",
+          "#bdfef4"
+        ]
+      },
+      "brand-github-core": {
+        "role": "channel",
+        "displayName": "GitHub Core",
+        "canonical": "#d5fbf5",
+        "oklch": "oklch(96.0% 0.040 184.9)",
+        "tonalRamp": [
+          "#060d0c",
+          "#192826",
+          "#2f4744",
+          "#476964",
+          "#688a85",
+          "#8bada8",
+          "#b5d0cb",
+          "#e1f3f0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero name only; 64/96/120px phone/tablet/desktop; violet tube over white tube."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, 40/44px phone / 72/76px tablet up; white word + violet word."
+      },
+      "script": {
+        "displayName": "Script",
+        "purpose": "Pink 'Hi, I'm' greeting only; 52/68/88px, rotated 4deg."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "In-section headlines under a neon title; 28px phone, 40px About on tablet, 48px elsewhere; soft white glow."
+      },
+      "card-title": {
+        "displayName": "Card Title",
+        "purpose": "Service card headings from tablet up; phones use 700 16/20px."
+      },
+      "body-lg": {
+        "displayName": "Body Large",
+        "purpose": "Hero and contact lede from tablet up."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy in text-secondary."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Card copy, footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav links; buttons use 700 16/20px."
+      },
+      "terminal": {
+        "displayName": "Terminal",
+        "purpose": "Logo, hints, channel labels, menu indices (VT323, 18-28px)."
+      },
+      "terminal-display": {
+        "displayName": "Terminal Display",
+        "purpose": "Typed '> role' line, 22/30/40px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "neon-text-xl-violet",
+        "value": "0 0 3px #b347ff, 0 0 10px #b347ff, 0 0 22px rgb(179 71 255 / 0.85), 0 0 48px rgb(179 71 255 / 0.6), 0 0 96px rgb(179 71 255 / 0.35)",
+        "purpose": "Violet display and headline tube words."
+      },
+      {
+        "name": "neon-text-xl-white",
+        "value": "0 0 3px #fff, 0 0 10px rgb(240 230 255 / 0.9), 0 0 22px rgb(201 184 255 / 0.75), 0 0 48px rgb(168 85 247 / 0.5), 0 0 96px rgb(168 85 247 / 0.3)",
+        "purpose": "White display and headline tube words."
+      },
+      {
+        "name": "neon-text-m-pink",
+        "value": "0 0 2px #ff2d95, 0 0 7px rgb(255 45 149 / 0.9), 0 0 16px rgb(255 45 149 / 0.65), 0 0 36px rgb(255 45 149 / 0.35)",
+        "purpose": "Script greeting."
+      },
+      {
+        "name": "neon-text-m-cyan",
+        "value": "0 0 2px #00e1ff, 0 0 7px rgb(0 225 255 / 0.9), 0 0 16px rgb(0 225 255 / 0.65), 0 0 36px rgb(0 225 255 / 0.35)",
+        "purpose": "Terminal role line."
+      },
+      {
+        "name": "neon-text-s-violet",
+        "value": "0 0 2px rgb(179 71 255 / 0.95), 0 0 6px rgb(179 71 255 / 0.65), 0 0 14px rgb(179 71 255 / 0.35)",
+        "purpose": "Logo, active nav label."
+      },
+      {
+        "name": "neon-text-s-cyan",
+        "value": "0 0 2px rgb(0 225 255 / 0.95), 0 0 6px rgb(0 225 255 / 0.65), 0 0 14px rgb(0 225 255 / 0.35)",
+        "purpose": "Outline button label."
+      },
+      {
+        "name": "neon-text-s-white",
+        "value": "0 0 2px rgb(255 255 255 / 0.8), 0 0 6px rgb(217 200 255 / 0.5), 0 0 14px rgb(168 85 247 / 0.3)",
+        "purpose": "Logo bracket, About title."
+      },
+      {
+        "name": "glow-text-white",
+        "value": "0 0 3px rgb(255 255 255 / 0.7), 0 0 12px rgb(233 213 255 / 0.45), 0 0 30px rgb(168 85 247 / 0.28)",
+        "purpose": "Space Grotesk headings."
+      },
+      {
+        "name": "glow-text-cyan",
+        "value": "0 0 4px rgb(34 211 238 / 0.9), 0 0 14px rgb(34 211 238 / 0.55), 0 0 32px rgb(34 211 238 / 0.3)",
+        "purpose": "Active mobile menu index."
+      },
+      {
+        "name": "glow-text-violet",
+        "value": "0 0 4px rgb(168 85 247 / 0.95), 0 0 14px rgb(168 85 247 / 0.6), 0 0 34px rgb(168 85 247 / 0.35)",
+        "purpose": "Active mobile menu label."
+      },
+      {
+        "name": "tube-glow",
+        "value": "0 0 22px rgb(var(--tube) / 0.45), 0 0 8px rgb(var(--tube) / 0.8), 0 0 2px rgb(var(--tube)), inset 0 0 6px rgb(var(--tube) / 0.55)",
+        "purpose": "Every outlined neon object; --tube from tube-violet (179 71 255), tube-cyan (0 225 255), tube-pink (255 45 149), tube-email (255 77 109), tube-linkedin (47 139 255), tube-github (34 224 200)."
+      },
+      {
+        "name": "icon-glow",
+        "value": "drop-shadow(0 0 7px rgb(var(--tube) / 0.35)) drop-shadow(0 0 3px rgb(var(--tube) / 0.65)) drop-shadow(0 0 1px rgb(var(--tube) / 0.95))",
+        "purpose": "filter on icons so glow follows the stroke."
+      },
+      {
+        "name": "glass",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.1), 0 24px 48px rgb(3 2 13 / 0.45)",
+        "purpose": "glass-card and glass-pill, with 12px backdrop blur."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid #22d3ee; outline-offset: 3px",
+        "purpose": "Global :focus-visible; keyboard keys use 0 0 0 3px #22d3ee."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hover-lift",
+        "value": "transform/filter 200ms ease-out; translateY(-2px) brightness(1.1)",
+        "purpose": "Neon buttons."
+      },
+      {
+        "name": "hover-scale",
+        "value": "transform 200ms ease-out; scale(1.05)",
+        "purpose": "Social buttons."
+      },
+      {
+        "name": "state-colour",
+        "value": "color/opacity/border-color/box-shadow 200ms",
+        "purpose": "Nav links, contact rows."
+      },
+      {
+        "name": "key-press",
+        "value": "transform/border-color/box-shadow 150ms ease-out",
+        "purpose": "Keyboard keys sinking in z."
+      },
+      {
+        "name": "caret-blink",
+        "value": "1.05s steps(1) infinite",
+        "purpose": "Terminal caret; motion-safe only."
+      },
+      {
+        "name": "typing",
+        "value": "Typed.js typeSpeed 70, backSpeed 40, backDelay 1800, startDelay 400",
+        "purpose": "Hero role line; static first role under reduced motion."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation/transition 0.01ms, scroll-behavior auto",
+        "purpose": "Global prefers-reduced-motion collapse."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "<768px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px",
+        "note": "container gutter changes to 40px"
+      }
+    ],
+    "layout": {
+      "container": "max-width 1280px; padding 20px / 48px (md) / 40px (xl)",
+      "sectionPadding": "72px / 96px / 120px",
+      "sceneUnit": "--u 0.42px / 0.86px / 1px for the 3D keyboard"
+    },
+    "codeConventions": {
+      "structure": "src/features/<feature>/{components,hooks,<feature>.data.js,index.js}; cross-feature UI in src/shared/ui, layout in src/shared/layout, hooks/config/lib in src/shared",
+      "tokens": "src/styles/tokens.css (@theme + @utility glow recipes)",
+      "fonts": "src/styles/fonts.css, self-hosted woff2 in public/fonts",
+      "source": "Figma O1B97AqVbP14FbtSiuTPYA, Neon Dusk variables and effect styles"
+    },
+    "openGaps": [
+      "EN/ES parity required by PRODUCT.md, not built",
+      "Canonical contact email undecided",
+      "No English CV"
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Gradient violet-to-pink capsule with a pink tube edge; the main call (Contact).",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Contact <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg></a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:9999px;padding:15px 28px;font:700 16px/20px var(--font-sans,'Space Grotesk',sans-serif);text-decoration:none;cursor:pointer;transition:transform .2s ease-out,filter .2s ease-out;color:#f5f3ff;background:linear-gradient(to right,#b347ff,#ff2d95);border:1.5px solid #ffe0f0;box-shadow:0 0 22px rgb(255 45 149 / .45),0 0 8px rgb(255 45 149 / .8),0 0 2px rgb(255 45 149),inset 0 0 6px rgb(255 45 149 / .55);}.ds-btn-primary:hover{transform:translateY(-2px);filter:brightness(1.1);}.ds-btn-primary:focus-visible{outline:2px solid #22d3ee;outline-offset:3px;}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Cyan tube outline capsule; secondary action (Download CV).",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Download CV <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/></svg></a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:9999px;padding:15px 28px;font:700 16px/20px var(--font-sans,'Space Grotesk',sans-serif);text-decoration:none;cursor:pointer;transition:transform .2s ease-out,filter .2s ease-out;color:#ddfbff;background:rgb(34 211 238 / .04);border:2px solid #ddfbff;text-shadow:0 0 2px rgb(0 225 255 / .95),0 0 6px rgb(0 225 255 / .65),0 0 14px rgb(0 225 255 / .35);box-shadow:0 0 22px rgb(0 225 255 / .45),0 0 8px rgb(0 225 255 / .8),0 0 2px rgb(0 225 255),inset 0 0 6px rgb(0 225 255 / .55);}.ds-btn-outline:hover{transform:translateY(-2px);filter:brightness(1.1);}.ds-btn-outline:focus-visible{outline:2px solid #22d3ee;outline-offset:3px;}"
+    },
+    {
+      "name": "Social Button",
+      "kind": "button",
+      "refersTo": "social-button",
+      "description": "Round neon tube for a contact channel; email shown, LinkedIn and GitHub swap the channel colour.",
+      "html": "<a class=\"ds-social\" href=\"#\" aria-label=\"Email\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg></a>",
+      "css": ".ds-social{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:9999px;border:1.5px solid #ffd9e0;background:rgb(255 92 122 / .06);color:#ffd9e0;transition:transform .2s ease-out;box-shadow:0 0 22px rgb(255 77 109 / .45),0 0 8px rgb(255 77 109 / .8),0 0 2px rgb(255 77 109),inset 0 0 6px rgb(255 77 109 / .55);}.ds-social svg{filter:drop-shadow(0 0 7px rgb(255 77 109 / .35)) drop-shadow(0 0 3px rgb(255 77 109 / .65)) drop-shadow(0 0 1px rgb(255 77 109 / .95));}.ds-social:hover{transform:scale(1.05);}.ds-social:focus-visible{outline:2px solid #22d3ee;outline-offset:3px;}"
+    },
+    {
+      "name": "Glass Pill Nav",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Floating glass pill with the terminal logo and links; active link glows violet over a tube bar.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-logo\"><span class=\"w\">&lt;</span><span class=\"v\">Portfolio /&gt;</span></span><ul><li><a href=\"#\" class=\"ds-nav-link is-active\" aria-current=\"location\"><span>Home</span><i></i></a></li><li><a href=\"#\" class=\"ds-nav-link\"><span>About</span><i></i></a></li><li><a href=\"#\" class=\"ds-nav-link\"><span>Tech Stack</span><i></i></a></li><li><a href=\"#\" class=\"ds-nav-link\"><span>Contact</span><i></i></a></li></ul></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;border-radius:9999px;padding:10px 10px 10px 26px;background:rgb(18 13 48 / .7);border:1px solid rgb(168 85 247 / .3);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgb(255 255 255 / .1),0 24px 48px rgb(3 2 13 / .45);}.ds-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;}.ds-nav-logo{display:inline-flex;gap:8px;font:28px/32px var(--font-mono,'VT323',monospace);letter-spacing:.28px;}.ds-nav-logo .w{color:#f5f3ff;text-shadow:0 0 2px rgb(255 255 255 / .8),0 0 6px rgb(217 200 255 / .5),0 0 14px rgb(168 85 247 / .3);}.ds-nav-logo .v{color:#f3e2ff;text-shadow:0 0 2px rgb(179 71 255 / .95),0 0 6px rgb(179 71 255 / .65),0 0 14px rgb(179 71 255 / .35);}.ds-nav-link{display:flex;flex-direction:column;align-items:center;gap:6px;padding:6px;text-decoration:none;font:500 15px/20px var(--font-sans,'Space Grotesk',sans-serif);color:#b9b5dd;transition:color .2s;}.ds-nav-link:hover{color:#f5f3ff;}.ds-nav-link i{display:block;width:18px;height:3px;border-radius:2px;opacity:0;background:#f3e2ff;}.ds-nav-link.is-active{color:#f3e2ff;text-shadow:0 0 2px rgb(179 71 255 / .95),0 0 6px rgb(179 71 255 / .65),0 0 14px rgb(179 71 255 / .35);}.ds-nav-link.is-active i{opacity:1;box-shadow:0 0 22px rgb(179 71 255 / .45),0 0 8px rgb(179 71 255 / .8),0 0 2px rgb(179 71 255),inset 0 0 6px rgb(179 71 255 / .55);}.ds-nav-link:focus-visible{outline:2px solid #22d3ee;outline-offset:3px;border-radius:6px;}"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Tilt Neon pair: a white tube word then a violet tube word.",
+      "html": "<h2 class=\"ds-heading\"><span class=\"w\">About</span><span class=\"v\">Me</span></h2>",
+      "css": ".ds-heading{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 22px;margin:0;font:400 72px/76px var(--font-neon,'Tilt Neon',sans-serif);letter-spacing:-.72px;}.ds-heading .w{color:#f5f3ff;text-shadow:0 0 3px #fff,0 0 10px rgb(240 230 255 / .9),0 0 22px rgb(201 184 255 / .75),0 0 48px rgb(168 85 247 / .5),0 0 96px rgb(168 85 247 / .3);}.ds-heading .v{color:#f3e2ff;text-shadow:0 0 3px #b347ff,0 0 10px #b347ff,0 0 22px rgb(179 71 255 / .85),0 0 48px rgb(179 71 255 / .6),0 0 96px rgb(179 71 255 / .35);}"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "service-card",
+      "description": "Glass card with a neon icon tile; tones rotate cyan, pink, violet. Shown as the desktop vertical card; tablet is a 24px-padded row with a 52px tile, phone a 12/14px-padded 16px-radius row with a 40px tile and a one-line summary.",
+      "html": "<article class=\"ds-card\"><span class=\"ds-card-tile\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"16 18 22 12 16 6\"/><polyline points=\"8 6 2 12 8 18\"/></svg></span><h4>Web &amp; Mobile App Development</h4><p>React front ends on FastAPI back ends, and Flutter apps for iOS and Android from one codebase.</p></article>",
+      "css": ".ds-card{display:flex;flex-direction:column;align-items:flex-start;gap:14px;max-width:360px;padding:28px;border-radius:22px;background:rgb(255 255 255 / .04);border:1px solid rgb(168 85 247 / .22);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgb(255 255 255 / .1),0 24px 48px rgb(3 2 13 / .45);}.ds-card-tile{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:15px;border:1.5px solid #ddfbff;background:rgb(34 211 238 / .06);color:#ddfbff;box-shadow:0 0 22px rgb(0 225 255 / .45),0 0 8px rgb(0 225 255 / .8),0 0 2px rgb(0 225 255),inset 0 0 6px rgb(0 225 255 / .55);}.ds-card-tile svg{filter:drop-shadow(0 0 7px rgb(0 225 255 / .35)) drop-shadow(0 0 3px rgb(0 225 255 / .65));}.ds-card h4{margin:0;font:500 20px/28px var(--font-sans,'Space Grotesk',sans-serif);color:#f5f3ff;}.ds-card p{margin:0;font:400 14px/22px var(--font-sans,'Space Grotesk',sans-serif);color:#b9b5dd;}@media (max-width:767px){.ds-card{flex-direction:row;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;}.ds-card-tile{width:40px;height:40px;border-radius:11px;}.ds-card-tile svg{width:18px;height:18px;}.ds-card h4{font:700 16px/20px var(--font-sans,'Space Grotesk',sans-serif);}}"
+    },
+    {
+      "name": "Contact Row",
+      "kind": "custom",
+      "refersTo": "contact-row",
+      "description": "Desktop channel row: tinted tile, VT323 label over handle, arrow; glows in channel colour on hover.",
+      "html": "<a class=\"ds-contact\" href=\"#\"><span class=\"ds-contact-tile\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg></span><span class=\"ds-contact-text\"><span class=\"l\">Email</span><span class=\"h\">name@example.com</span></span><span class=\"ds-contact-arrow\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></span></a>",
+      "css": ".ds-contact{display:flex;align-items:center;gap:16px;max-width:520px;padding:14px 16px;border-radius:18px;border:1px solid rgb(255 92 122 / .4);background:rgb(255 255 255 / .05);text-decoration:none;transition:border-color .2s,box-shadow .2s;}.ds-contact:hover{border-color:#ff5c7a;box-shadow:0 0 10px rgb(255 92 122 / .65),0 0 30px rgb(255 92 122 / .3);}.ds-contact:focus-visible{outline:2px solid #22d3ee;outline-offset:3px;}.ds-contact-tile{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;flex-shrink:0;border-radius:14px;background:rgb(255 92 122 / .14);color:#ff5c7a;}.ds-contact-text{display:flex;flex-direction:column;gap:2px;flex:1;}.ds-contact .l{font:18px/20px var(--font-mono,'VT323',monospace);letter-spacing:.72px;text-transform:uppercase;color:#7e7aa8;}.ds-contact .h{font:400 16px/26px var(--font-sans,'Space Grotesk',sans-serif);color:#f5f3ff;}.ds-contact-arrow{color:#ff5c7a;display:inline-flex;}"
+    },
+    {
+      "name": "Terminal Role Line",
+      "kind": "custom",
+      "refersTo": "terminal-display",
+      "description": "VT323 cyan prompt with a blinking pink tube caret.",
+      "html": "<p class=\"ds-role\">&gt; Mobile Developer<span class=\"ds-caret\"></span></p>",
+      "css": ".ds-role{display:flex;align-items:center;gap:8px;margin:0;font:40px/44px var(--font-mono,'VT323',monospace);color:#ddfbff;text-shadow:0 0 2px #00e1ff,0 0 7px rgb(0 225 255 / .9),0 0 16px rgb(0 225 255 / .65),0 0 36px rgb(0 225 255 / .35);}.ds-caret{display:inline-block;width:14px;height:30px;border-radius:2px;background:#ffe0f0;box-shadow:0 0 22px rgb(255 45 149 / .45),0 0 8px rgb(255 45 149 / .8),0 0 2px rgb(255 45 149),inset 0 0 6px rgb(255 45 149 / .55);animation:ds-blink 1.05s steps(1) infinite;}@keyframes ds-blink{0%,49%{opacity:1}50%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){.ds-caret{animation:none;}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Neon Dusk",
+    "overview": "The site is a developer's portfolio lit like a synthwave night. Every page sits under one indigo-to-violet sky with blurred aurora light, a starfield and a violet perspective grid floor. Neon-tube lettering names him and each section. Nothing is lit from above: surfaces glow from inside, from a small, fixed set of neon tubes. The system was drawn in the user's Figma file (`O1B97AqVbP14FbtSiuTPYA`, \"Neon Dusk\" page and variable collection), and the code mirrors that collection's variables and effect styles one to one.\n\nDensity is low and theatrical. Each section is a stage: a neon title centred over its own aurora, then a few large elements (portrait, keyboard, contact rows) with generous air between them. Copy is set plainly in Space Grotesk so that the neon is only ever the titles, the edges and the light. The site is dark only; there is no light theme (a binding brand commitment).",
+    "keyCharacteristics": [
+      "One night sky behind everything: gradient, aurora, starfield, grid floor.",
+      "Neon tubes in three colours, one job each: violet for identity and active state, cyan for labels and secondary actions, pink for the caret, the greeting and the primary gradient.",
+      "Glow is built from layered, blurred, zero-offset shadows. Each layer is tighter and brighter towards the core.",
+      "Translucent glass surfaces with a hairline violet edge, never opaque panels.",
+      "Four self-hosted faces, each with its own job: Tilt Neon, Neonderthaw, Space Grotesk, VT323."
+    ],
+    "rules": [
+      {
+        "name": "The One Tube Per Job Rule",
+        "body": "Violet means identity or \"you are here\"; cyan means a label or a secondary action; pink means the greeting, the caret or the primary call. Don't add a fourth tube colour, and don't swap tube jobs for variety.",
+        "section": "colors"
+      },
+      {
+        "name": "The Channel Colour Rule",
+        "body": "The coral, blue and teal brand neons belong only to the email, LinkedIn and GitHub controls. They never decorate anything else.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lit Core Rule",
+        "body": "A neon glyph is drawn in its pale core tint (`*-core`, or `text-primary` for white tubes) and haloed in its saturated tube colour. It is never drawn in the saturated colour on its own.",
+        "section": "colors"
+      },
+      {
+        "name": "The Neon Is For Names Rule",
+        "body": "Tilt Neon and Neonderthaw set names and section titles only. Copy, buttons and cards stay in Space Grotesk.",
+        "section": "typography"
+      },
+      {
+        "name": "The Prompt Voice Rule",
+        "body": "VT323 marks machine-voice text: the prompt, hints, channel labels and indices. It doesn't set sentences of copy.",
+        "section": "typography"
+      },
+      {
+        "name": "The Core-Out Glow Rule",
+        "body": "Every glow stacks from a tight, bright core to a wide, faint halo. Offsets stay at zero. A single flat shadow layer is not a glow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Recipe Not Literal Rule",
+        "body": "New neon objects use the `tube-glow` / `neon-text-*` / `glow-text-*` / `icon-glow` utilities with a `tube-*` colour. Don't hand-write new text-shadow stacks.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** take every colour from the `@theme` tokens in `src/styles/tokens.css` and every glow from its utilities (`neon-text-*`, `glow-text-*`, `tube-glow` + `tube-<colour>`, `icon-glow`, `glass-card`, `glass-pill`).",
+      "**Do** set section titles as a white tube word followed by a violet tube word in Tilt Neon.",
+      "**Do** draw neon glyphs in their core tint and let the saturated tube colour be the halo (The Lit Core Rule).",
+      "**Do** give each new section its own aurora lights behind the content, and keep the whole page on the one night gradient.",
+      "**Do** keep components in their feature folder (`src/features/<feature>/{components,hooks}` plus `<feature>.data.js`), and move only cross-feature UI and layout to `src/shared/{ui,layout}`.",
+      "**Do** respect `prefers-reduced-motion`: animations collapse to 0.01ms, typing stops, smooth scroll turns off.",
+      "**Do** keep the global focus ring (2px Neon Cyan, 3px offset) visible on every interactive element."
+    ],
+    "donts": [
+      "**Don't** add a light theme or a light surface. Neon Dusk is dark only.",
+      "**Don't** use the email, LinkedIn or GitHub brand neons outside their own channel controls.",
+      "**Don't** introduce a fourth tube colour, or use cyan or pink for identity and active state.",
+      "**Don't** use opaque, flat panels or offset drop shadows. Containers are glass and glow from the core out.",
+      "**Don't** set copy, buttons or card text in Tilt Neon or Neonderthaw.",
+      "**Don't** add runtime particle or canvas backgrounds to the sky. The page once lagged from a particle background, and the sky is built from static layers."
+    ]
+  }
+}

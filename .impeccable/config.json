@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "space grotesk",
+        "createdAt": "2026-12-05T11:32:11.819Z",
+        "reason": "Specified by the user's approved Figma design (Neon Dusk type scale: Display/Heading/Body/Label styles all Space Grotesk); user said 'figma looks good, start implementing the figma design'"
+      }
+    ]
+  }
+}

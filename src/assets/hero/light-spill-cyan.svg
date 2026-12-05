@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="477" height="477" viewBox="0 0 477 477" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Light spill cyan" filter="url(#filter0_f_0_231)">
+<circle cx="238.5" cy="238.5" r="148.5" fill="#00E1FF" fill-opacity="0.25"/>
+</g>
+<defs>
+<filter id="filter0_f_0_231" x="0" y="0" width="477" height="477" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="45" result="effect1_foregroundBlur_0_231"/>
+</filter>
+</defs>
+</svg>

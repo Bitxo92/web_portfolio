@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="639" height="639" viewBox="0 0 639 639" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Light spill pink" filter="url(#filter0_f_0_161)">
+<circle cx="319.5" cy="319.5" r="211.5" fill="#FF2D95" fill-opacity="0.32"/>
+</g>
+<defs>
+<filter id="filter0_f_0_161" x="0" y="0" width="639" height="639" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="54" result="effect1_foregroundBlur_0_161"/>
+</filter>
+</defs>
+</svg>

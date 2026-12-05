@@ -1,401 +1,103 @@
-@import url("https://fonts.googleapis.com/css2?family=Bangers&family=Edu+AU+VIC+WA+NT+Arrows:wght@400..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=VT323&display=swap");
 @import "tailwindcss";
-
-@theme {
-  /* Theme-based CSS variables */
-  --color-border: hsl(var(--border));
-  --color-background: hsl(var(--background));
-  --color-foreground: hsl(var(--foreground));
-  --color-primary: hsl(var(--primary));
-  --color-primary-foreground: hsl(var(--primary-foreground));
-  --color-card: hsl(var(--card));
-
-  --animate-float: float 6s ease-in-out infinite;
-  --animate-fade-in: fade-in 0.7s ease-out forwards;
-  --animate-fade-in-delay-1: fade-in 0.7s ease-out 0.2s forwards;
-  --animate-fade-in-delay-2: fade-in 0.7s ease-out 0.4s forwards;
-  --animate-fade-in-delay-3: fade-in 0.7s ease-out 0.6s forwards;
-  --animate-fade-in-delay-4: fade-in 0.7s ease-out 0.8s forwards;
-  --animate-shake: shake 0.4s ease-in-out;
-
-  /* Keyframes */
-  @keyframes shake {
-    0%,
-    100% {
-      transform: translateX(0);
-    }
-    25% {
-      transform: translateX(-4px);
-    }
-    50% {
-      transform: translateX(4px);
-    }
-    75% {
-      transform: translateX(-4px);
-    }
-  }
-
-  @keyframes float {
-    0%,
-    100% {
-      transform: translateY(0);
-    }
-    50% {
-      transform: translateY(-10px);
-    }
-  }
-
-  @keyframes fade-in {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-}
+/* Images never hold class names; skipping them keeps Tailwind's file scan (and its cache) to source code. */
+@source not "./assets";
+@import "./styles/fonts.css";
+@import "./styles/tokens.css";
 
 @layer base {
-  :root {
-    --background: 210 40% 98%;
-    --foreground: 222 47% 11%;
-    --card: 0 0% 100%;
-    --primary: 250 47% 60%;
-    --primary-foreground: 210 40% 98%;
-    --border: 214 32% 91%;
-  }
-
-  .dark {
-    --background: 0 0% 0%;
-    --foreground: 213 31% 91%;
-    --card: 222 47% 8%;
-    --primary: 250 65% 65%;
-    --primary-foreground: 213 31% 91%;
-    --border: 217 33% 20%;
-  }
-
-  * {
-    @apply border-border;
-  }
-
   html {
-    @apply scroll-smooth;
+    scroll-behavior: smooth;
+    background-color: var(--color-bg-base);
+    color-scheme: dark;
   }
 
   body {
-    @apply bg-background text-foreground transition-colors duration-300;
-    font-feature-settings: "rlig" 1, "calt" 1;
+    margin: 0;
+    background-color: var(--color-bg-base);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
-  #root {
-    max-width: 100%;
-    margin: 0 auto;
-    padding: 0;
-    text-align: center;
-    font-family: "Roboto condensed";
+  /* How far the synthwave floor rises into the last section. The contact section keeps this
+     much free space at its bottom; the footer's floor reaches up by the same amount and runs
+     down to the end of the page. */
+  :root {
+    --floor-rise: 96px;
+  }
+  @media (min-width: 768px) {
+    :root {
+      --floor-rise: min(190px, 17svh);
+    }
+  }
+  @media (min-width: 1024px) {
+    :root {
+      --floor-rise: min(190px, 15svh);
+    }
+  }
+
+  /* Each section is one screen tall and already pads for the floating nav. On desktop,
+     scrolling settles on a section's top edge when it is close to one. */
+  @media (min-width: 1024px) {
+    html {
+      scroll-snap-type: y proximity;
+    }
+    main > section {
+      scroll-snap-align: start;
+    }
+  }
+
+  ::selection {
+    background-color: rgb(168 85 247 / 0.45);
+    color: var(--color-text-primary);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-neon-cyan);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  /* Scrollbar in the palette */
+  * {
+    scrollbar-color: var(--color-border-subtle) var(--color-bg-base);
   }
 }
 
-@layer utilities {
-  @keyframes neon-flicker {
-    0%,
-    19%,
-    21%,
-    23%,
-    25%,
-    54%,
-    56%,
-    100% {
-      opacity: 1;
-      text-shadow: 0 0 5px currentColor, 0 0 10px currentColor,
-        0 0 20px currentColor, 0 0 40px currentColor;
-    }
-    20%,
-    24%,
-    55% {
-      opacity: 0.6;
-      text-shadow: none;
-    }
-  }
-  /* White neon glow for Developer title navbar */
-  .dark .neon-white-navbar {
-    display: inline-block;
-    color: #f8f8f8;
-    -webkit-text-fill-color: currentColor;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-    transform: translateZ(0);
-
-    /* Softer, tinted glow */
-    filter: drop-shadow(0 0 1.5px #f8f8f8) drop-shadow(0 0 3px #d1d5db)
-      drop-shadow(0 0 6px #9ca3af);
-  }
-  /* White neon glow */
-  .dark .neon-white {
-    color: #fff;
-    text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #fff, 0 0 40px #fff;
-  }
-
-  .dark .neon-purple {
-    color: #a855f7;
-    text-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7, 0 0 20px #a855f7,
-      0 0 40px #a855f7;
-  }
-
-  /* Purple neon with flicker */
-  .dark .neon-purple-flicker {
-    display: inline-block; /* prevents boxy paint */
-    color: #a855f7;
-    -webkit-text-fill-color: currentColor;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-    transform: translateZ(0);
-    animation: neon-flicker-ios 2.5s infinite;
-  }
-
-  /* New flicker animation using drop-shadow */
-  @keyframes neon-flicker-ios {
-    0%,
-    19%,
-    21%,
-    23%,
-    25%,
-    54%,
-    56%,
-    100% {
-      opacity: 1;
-      filter: drop-shadow(0 0 4px #a855f7) drop-shadow(0 0 8px #a855f7)
-        drop-shadow(0 0 16px #a855f7);
-    }
-    20%,
-    24%,
-    55% {
-      opacity: 0.6;
-      filter: none;
-    }
-  }
-  .dark .neon-card {
-    position: relative;
-    border-radius: 0.75rem;
-    border: 2px solid #a855f7;
-    box-shadow: 0 0 2px #a855f7, 0 0 5px #a855f7;
-    z-index: 0;
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
-  }
-
-  .dark .neon-card:hover {
-    box-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7, 0 0 20px #a855f7,
-      0 0 40px #a855f7;
-    transform: scale(1.03);
-  }
-
-  .dark .typed-cursor {
-    color: #a855f7 !important;
-    text-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7, 0 0 20px #a855f7,
-      0 0 40px #a855f7 !important;
-    font-family: "VT323", monospace !important;
-    font-size: 150% !important;
-    font-weight: bold !important;
-    animation: blink 1s infinite !important;
-  }
-
-  /* Custom neon cursor for Typed.js when using cursorChar */
-  .dark .neon-purple-cursor {
-    color: #a855f7;
-    text-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7, 0 0 20px #a855f7,
-      0 0 40px #a855f7;
-    animation: blink 1s infinite;
-  }
-
-  /* Ensure the typed text container inherits neon white in dark mode */
-  .dark .neon-white .typed-cursor {
-    color: #a855f7 !important;
-    text-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7, 0 0 20px #a855f7,
-      0 0 40px #a855f7 !important;
-  }
-
-  .dark .neon-mail {
-    filter: drop-shadow(0 0 5px #ff4c4c) drop-shadow(0 0 10px #ff4c4c)
-      drop-shadow(0 0 20px #ff4c4c);
-  }
-
-  .dark .neon-github {
-    filter: drop-shadow(0 0 5px #40e0d0) drop-shadow(0 0 10px #40e0d0)
-      drop-shadow(0 0 20px #40e0d0);
-  }
-
-  .dark .neon-linkedin {
-    filter: drop-shadow(0 0 5px #0a66c2) drop-shadow(0 0 10px #0a66c2)
-      drop-shadow(0 0 20px #0a66c2);
-  }
-  .dark .neon-button {
-    position: relative;
-    background: transparent;
-    border: 2px solid #a855f7;
-    color: white;
-    overflow: hidden;
-    box-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7;
-    transition: all 0.3s ease;
-  }
-  .dark .neon-icon {
-    filter: drop-shadow(0 0 3px rgba(139, 92, 246, 1)) /* bright core */
-      drop-shadow(0 0 8px rgba(139, 92, 246, 0.9)) /* mid glow */
-      drop-shadow(0 0 15px rgba(139, 92, 246, 0.8)) /* outer glow */
-      drop-shadow(0 0 25px rgba(139, 92, 246, 0.6)) /* wide glow */
-      drop-shadow(0 0 40px rgba(139, 92, 246, 0.4)); /* soft halo */
-  }
-  @keyframes neon-glow {
-    0%,
-    100% {
-      box-shadow: 0 0 10px rgba(255, 0, 255, 0.6),
-        0 0 20px rgba(0, 255, 255, 0.6), 0 0 30px rgba(255, 0, 128, 0.6);
-    }
-    50% {
-      box-shadow: 0 0 20px rgba(255, 0, 255, 0.9),
-        0 0 40px rgba(0, 255, 255, 0.9), 0 0 60px rgba(255, 0, 128, 0.9);
-    }
-  }
-
-  .animate-neon-glow {
-    animation: neon-glow 3s infinite alternate;
-  }
-
-  .container {
-    margin-inline: auto;
-    padding-inline: 2rem;
-  }
-  .animate-shake {
-    animation: var(--animate-shake);
-  }
-
-  @media (min-width: 640px) {
-    .container {
-      max-width: 640px;
-    }
-  }
-
-  @media (min-width: 768px) {
-    .container {
-      max-width: 768px;
-    }
-  }
-
-  @media (min-width: 1024px) {
-    .container {
-      max-width: 1024px;
-    }
-  }
-
-  @media (min-width: 1280px) {
-    .container {
-      max-width: 1280px;
-    }
-  }
-
-  @media (min-width: 1400px) {
-    .container {
-      max-width: 1400px;
-    }
-  }
-
-  .text-glow {
-    @apply relative;
-    text-shadow: 0 0 10px rgba(167, 139, 250, 0.5);
-  }
-
-  .card-hover {
-    @apply transition-transform duration-300 hover:scale-[1.02] hover:shadow-lg;
-  }
-
-  .gradient-border {
-    @apply relative rounded-md;
-    background: linear-gradient(
-      to right,
-      hsl(var(--card) / 0.5),
-      hsl(var(--card) / 0.5)
-    );
-    border: 1px solid transparent;
-  }
-
-  .cosmic-button {
-    @apply px-6 py-2 rounded-md bg-primary text-primary-foreground font-medium transition-all duration-300 hover:shadow-[0_0_10px_rgba(139,92,246,0.5)] hover:scale-105 active:scale-95;
-  }
-  .typed-cursor {
-    font-family: "VT323", monospace;
-    font-size: 150%;
-    font-weight: bold;
-    color: #6366f1;
-    animation: blink 1s infinite;
-  }
-
-  @keyframes blink {
-    50% {
-      opacity: 0;
-    }
-  }
-
-  @keyframes rgb-glow {
-    0%,
-    100% {
-      box-shadow: 0 0 20px rgba(236, 72, 153, 0.5),
-        /* pink glow */ 0 0 40px rgba(168, 85, 247, 0.5),
-        /* purple glow */ 0 0 60px rgba(34, 211, 238, 0.5); /* cyan glow */
-    }
-    50% {
-      box-shadow: 0 0 30px rgba(236, 72, 153, 0.7),
-        /* stronger pink */ 0 0 60px rgba(168, 85, 247, 0.7),
-        /* stronger purple */ 0 0 90px rgba(34, 211, 238, 0.7); /* stronger cyan */
-    }
-  }
-  .dark .neon-border {
-    position: relative;
-    border-radius: 0.75rem;
-    border: 2px solid #a855f7;
-    box-shadow: 0 0 2px #a855f7, 0 0 10px #a855f7;
-    z-index: 0;
-  }
-
-  .dark .avatar-glow {
-    animation: rgb-glow 3s ease-in-out infinite;
-  }
-
-  @keyframes spin-slow {
-    from {
-      transform: rotate(0deg);
-    }
-    to {
-      transform: rotate(360deg);
-    }
-  }
-
-  .animate-spin-slow {
-    @apply absolute inset-0 rounded-full;
-    background: hsl(var(--foreground) / 0.2); /* Light mode border color */
-    border-width: 2px;
-  }
-
-  .dark .animate-spin-slow {
-    animation: spin-slow 8s linear infinite, border-glow 3s ease-in-out infinite;
-    background: linear-gradient(
-      45deg,
-      rgba(236, 72, 153, 1),
-      /* Pink */ rgba(168, 85, 247, 1),
-      /* Purple */ rgba(34, 211, 238, 1) /* Cyan */
-    );
+@keyframes caret-blink {
+  0%,
+  49% {
     opacity: 1;
-    border-width: 8px;
   }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
 
-  .dark .animate-spin-slow::before {
-    content: "";
-    position: absolute;
-    inset: -8px;
-    background: inherit;
-    border-radius: inherit;
-    filter: blur(12px);
-    opacity: 0.8;
-    z-index: -1;
+/* Scroll cue: the chevrons drop, speeding up like a fall, then spring back up. */
+@keyframes scroll-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(7px);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

@@ -36,21 +36,21 @@ What a neighbouring junior portfolio cannot truthfully copy:
 
 ## Operating Context
 
-- Single-page site with sections in this order: Hero, About, Skills, Projects, Contact, then a footer. A catch-all route serves the 404 page.
+- Single-page site with sections in this order: Hero, About, Tech Stack, Let's Connect, then a footer. There is no projects section (removed by the user, 2026-12-05). A catch-all route serves the 404 page.
 - Visitors evaluate it next to his CV (PDF), LinkedIn profile and GitHub (`Bitxo92`). Project cards link to GitHub repositories.
-- The live site has a light/dark toggle. The redesign is dark only (see Brand Commitments).
+- Dark only; there is no theme toggle (see Brand Commitments).
 - Hiring context: a recent graduate (June 2025) with a junior role and freelance work behind him, competing for developer roles.
 
 ## Capabilities and Constraints
 
-- Stack in place: React 19, Vite 7, Tailwind CSS 4, Framer Motion, Typed.js, Lottie, lucide-react, react-router-dom.
-- Current functions: section navigation with an active-section indicator, mobile menu, theme toggle, CV download, mailto link, LinkedIn and GitHub links, project cards with expandable descriptions.
+- Stack in place: React 19, Vite 7, Tailwind CSS 4, Typed.js, lucide-react, react-router-dom. Code is organised by feature (`src/features/*`) with a shared layer (`src/shared/*`). Fonts are self-hosted.
+- Current functions: section navigation with an active-section indicator, full-screen mobile menu, CV download, email/LinkedIn/GitHub links, and an interactive 3D Tech Stack keyboard that shows what each technology does for a client.
 - **Bilingual requirement (confirmed, not yet built):** the site must work in English and Spanish, with a way to switch language. Both languages have equal standing, so copy, layouts and button labels must also fit the longer Spanish strings. No i18n mechanism exists yet.
 - **Performance matters:** a particle background was removed because it made the page lag (commit fe4758b). Heavy ambient effects that cost scroll or frame performance are a known risk.
 - Several logos (tech skills, GitHub, React, Tailwind) load from third-party CDNs at runtime. The Contact section also fetches a Lottie animation from lottie.host but never renders it.
 
 **Decided (2026-12-05)**
-- No availability claim: the site doesn't say he is open for projects or available. The client action reads "Start a project".
+- No availability claim: the site doesn't say he is open for projects or available. The approved Neon Dusk design labels the client action "Contact" (2026-12-05; this replaced the earlier "Start a project" wording).
 - Contact runs through the email, LinkedIn and GitHub links (icons with labels). There is no enquiry form and no backend.
 
 **Open decisions**

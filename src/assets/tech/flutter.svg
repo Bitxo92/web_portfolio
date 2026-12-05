@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Flutter">
+<g id="Group">
+<path id="Vector" d="M4.22812 22.0687L26.2281 0H39.7719L11.0344 28.7375L4.22812 22.0687ZM26.2281 44H39.7719L28.05 32.2781L39.7719 20.3156H26.2281L14.5062 32.1406L26.2281 44Z" fill="#3FB6D3"/>
+</g>
+<path id="Vector_2" d="M28.05 32.2781L21.175 25.4031L14.5063 32.1406L21.175 38.8781L28.05 32.2781Z" fill="#27AACD"/>
+<path id="Vector_3" d="M39.7719 44L28.05 32.2781L21.175 38.8781L26.2281 44H39.7719Z" fill="#19599A"/>
+<path id="Vector_4" d="M21.175 38.8781L31.7625 35.9906L28.05 32.2781L21.175 38.8781Z" fill="url(#paint0_linear_0_73)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_73" x1="20.4067" y1="39.9987" x2="29.8461" y2="34.1684" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1B4E94"/>
+<stop offset="0.63" stop-color="#1A5497"/>
+<stop offset="1" stop-color="#195A9B"/>
+</linearGradient>
+</defs>
+</svg>

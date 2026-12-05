@@ -1,0 +1,36 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="404" height="158" viewBox="0 0 404 158" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Neon floor" filter="url(#filter0_dd_0_92)">
+<ellipse cx="202" cy="79" rx="150" ry="27" fill="url(#paint0_radial_0_92)" shape-rendering="crispEdges"/>
+<mask id="stroke0_0_92" fill="white">
+<path d="M352 79C352 93.9117 284.843 106 202 106C119.157 106 52 93.9117 52 79C52 64.0883 119.157 52 202 52C284.843 52 352 64.0883 352 79Z"/>
+</mask>
+<ellipse cx="202" cy="79" rx="150" ry="27" stroke-width="4" stroke="url(#paint1_linear_0_92)" shape-rendering="crispEdges" mask="url(#stroke0_0_92)"/>
+</g>
+<defs>
+<filter id="filter0_dd_0_92" x="0" y="0" width="404" height="158" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="9"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.92549 0 0 0 0 0.282353 0 0 0 0 0.6 0 0 0 0.5 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_92"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="26"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.92549 0 0 0 0 0.282353 0 0 0 0 0.6 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_92" result="effect2_dropShadow_0_92"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_0_92" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_0_92" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(202 79) scale(150 27)">
+<stop stop-color="#A855F7" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_92" x1="52" y1="79" x2="352" y2="79" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EC4899"/>
+<stop offset="0.5" stop-color="#A855F7"/>
+<stop offset="1" stop-color="#22D3EE"/>
+</linearGradient>
+</defs>
+</svg>
