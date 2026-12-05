@@ -2,6 +2,7 @@ import { Aurora } from "../../../shared/layout/Aurora";
 import { Container } from "../../../shared/layout/Container";
 import { SectionHeading } from "../../../shared/ui/SectionHeading";
 import { SocialLinks } from "../../../shared/ui/SocialLinks";
+import { Reveal } from "../../../shared/ui/Reveal";
 import { contactCopy } from "../contact.data";
 import { ContactIllustration } from "./ContactIllustration";
 
@@ -21,22 +22,24 @@ export function ContactSection() {
       <Aurora tone="violet" className="top-[-15px] left-[47%] -z-10 w-[61%]" />
 
       <Container className="flex flex-col items-center gap-10 lg:gap-[clamp(20px,3.5svh,40px)]">
-        <SectionHeading id="contact-title" title="Let's" accent="Connect" />
+        <Reveal>
+          <SectionHeading id="contact-title" title="Let's" accent="Connect" />
+        </Reveal>
 
         <div className="flex w-full flex-col items-center gap-6 lg:gap-[clamp(16px,3svh,28px)]">
-          <div className="flex items-center gap-7 md:gap-14 lg:gap-16">
+          <Reveal delay={0.1} distance={40} className="flex items-center gap-7 md:gap-14 lg:gap-16">
             <ContactIllustration className="w-[200px] md:w-[272px] lg:w-[clamp(180px,calc((85svh-310px)*0.773),300px)]" />
             <SocialLinks direction="column" className="gap-5 md:gap-[26px]" size="adaptive" />
-          </div>
+          </Reveal>
 
-          <div className="flex w-full flex-col items-center gap-4 text-center">
+          <Reveal delay={0.2} className="flex w-full flex-col items-center gap-4 text-center">
             <h3 className="text-[28px] leading-[34px] font-bold tracking-[-0.28px] text-text-primary glow-text-white md:text-[48px] md:leading-[52px] md:tracking-[-0.96px]">
               {contactCopy.title}
             </h3>
             <p className="max-w-[560px] text-base leading-[26px] text-text-secondary md:text-lg md:leading-[30px] lg:max-w-[680px]">
               {contactCopy.body}
             </p>
-          </div>
+          </Reveal>
         </div>
       </Container>
     </section>

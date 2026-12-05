@@ -3,6 +3,7 @@ import { Starfield } from "../../../shared/layout/Starfield";
 import { SynthwaveGrid } from "../../../shared/layout/SynthwaveGrid";
 import { Container } from "../../../shared/layout/Container";
 import { SocialLinks } from "../../../shared/ui/SocialLinks";
+import { Reveal } from "../../../shared/ui/Reveal";
 import { heroCopy } from "../hero.data";
 import { AvatarRing } from "./AvatarRing";
 import { TypedRole } from "./TypedRole";
@@ -11,7 +12,8 @@ import { ScrollCue } from "./ScrollCue";
 /**
  * Desktop: intro on the left, portrait + contact buttons on the right.
  * Tablet/phone: one centred column — greeting, portrait, name, role, description, buttons.
- * The two desktop columns use `display: contents` below lg so `order` can restack their children.
+ * The two desktop columns use `display: contents` below lg so `order` can restack their children;
+ * the reveals sit on those children (not on wrappers) so the reordering keeps working.
  */
 export function HeroSection() {
   return (
@@ -29,29 +31,42 @@ export function HeroSection() {
       <Container>
         <div className="flex flex-col items-center gap-2.5 text-center md:gap-[18px] lg:flex-row lg:items-center lg:justify-between lg:gap-12 lg:text-left">
           <div className="contents lg:flex lg:flex-col lg:items-start lg:gap-4">
-            <p
+            <Reveal
+              as="p"
               aria-hidden="true"
               className="order-1 rotate-[4deg] font-script text-[52px] leading-[50px] text-neon-pink-core neon-text-m-pink md:text-[68px] md:leading-[66px] lg:text-[clamp(64px,9.8svh,88px)] lg:leading-[0.955]"
             >
               {heroCopy.greeting}
-            </p>
-            <h1
+            </Reveal>
+            <Reveal
+              as="h1"
+              delay={0.12}
               id="hero-title"
               className="order-3 flex flex-col font-neon text-[64px] leading-[62px] tracking-[-0.64px] md:text-[96px] md:leading-[92px] md:tracking-[-0.96px] lg:text-[clamp(84px,13.3svh,120px)] lg:leading-[0.934] lg:tracking-[-0.01em]"
             >
               <span className="sr-only">{heroCopy.greeting} </span>
               <span className="text-neon-violet-core neon-text-xl-violet">{heroCopy.firstName}</span>
               <span className="text-text-primary neon-text-xl-white">{heroCopy.lastName}</span>
-            </h1>
-            <TypedRole className="order-4" />
-            <p className="order-5 max-w-[350px] text-base leading-[26px] text-text-secondary md:max-w-[600px] md:text-lg md:leading-[30px] lg:max-w-[520px]">
+            </Reveal>
+            <Reveal delay={0.22} className="order-4">
+              <TypedRole />
+            </Reveal>
+            <Reveal
+              as="p"
+              delay={0.3}
+              className="order-5 max-w-[350px] text-base leading-[26px] text-text-secondary md:max-w-[600px] md:text-lg md:leading-[30px] lg:max-w-[520px]"
+            >
               {heroCopy.description}
-            </p>
+            </Reveal>
           </div>
 
           <div className="contents lg:flex lg:flex-col lg:items-center lg:gap-7">
-            <AvatarRing className="order-2 my-2 w-[208px] md:my-0 md:w-[clamp(240px,calc(100svh-810px),322px)] lg:w-[clamp(300px,calc(100svh-330px),468px)]" />
-            <SocialLinks className="order-6 mt-3.5 gap-4 md:mt-[18px] lg:mt-0 lg:gap-[14px]" />
+            <Reveal delay={0.08} distance={40} className="order-2 my-2 md:my-0">
+              <AvatarRing className="w-[208px] md:w-[clamp(240px,calc(100svh-810px),322px)] lg:w-[clamp(300px,calc(100svh-330px),468px)]" />
+            </Reveal>
+            <Reveal delay={0.4} className="order-6 mt-3.5 md:mt-[18px] lg:mt-0">
+              <SocialLinks className="gap-4 lg:gap-[14px]" />
+            </Reveal>
           </div>
         </div>
       </Container>

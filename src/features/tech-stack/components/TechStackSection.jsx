@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Aurora } from "../../../shared/layout/Aurora";
 import { Container } from "../../../shared/layout/Container";
 import { SectionHeading } from "../../../shared/ui/SectionHeading";
+import { Reveal } from "../../../shared/ui/Reveal";
 import { DEFAULT_KEY, techKeys } from "../techStack.data";
 import { Keyboard } from "./Keyboard";
 import { KeyCallout } from "./KeyCallout";
@@ -23,20 +24,22 @@ export function TechStackSection() {
       <Aurora tone="violet" className="top-[220px] left-[50%] -z-10 w-[60%] opacity-80" />
 
       <Container className="flex flex-col items-center gap-2 md:gap-4 lg:gap-[clamp(16px,3.5svh,56px)]">
-        <div className="flex flex-col items-center gap-2 md:gap-2.5">
+        <Reveal className="flex flex-col items-center gap-2 md:gap-2.5">
           <SectionHeading id="tech-stack-title" title="Tech" accent="Stack" />
           <p className="font-mono text-lg leading-5 tracking-[0.72px] text-text-muted">
             (hint: <span className="[@media(pointer:coarse)]:hidden">press</span>
             <span className="hidden [@media(pointer:coarse)]:inline">tap</span> a key)
           </p>
-        </div>
+        </Reveal>
 
-        <div
+        <Reveal
+          delay={0.12}
+          distance={48}
           className="relative h-[330px] w-full max-w-[350px] [--kx:-6px] [--ky:-40px] [--u:0.42px] [perspective:calc(2200*var(--u))] md:h-[560px] md:max-w-[738px] md:[--kx:-60px] md:[--ky:-10px] md:[--u:0.86px] lg:h-[calc(600*var(--u))] lg:max-w-none lg:[--kx:-150px] lg:[--ky:0px] lg:[--u:clamp(0.62px,calc((100svh-300px)/600),1px)]"
         >
           <Keyboard selectedId={selectedId} onSelect={setSelectedId} />
           <KeyCallout tech={selected} className="absolute right-0 bottom-1.5 md:bottom-2" />
-        </div>
+        </Reveal>
       </Container>
     </section>
   );

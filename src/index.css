@@ -39,17 +39,6 @@
     }
   }
 
-  /* Each section is one screen tall and already pads for the floating nav. On desktop,
-     scrolling settles on a section's top edge when it is close to one. */
-  @media (min-width: 1024px) {
-    html {
-      scroll-snap-type: y proximity;
-    }
-    main > section {
-      scroll-snap-align: start;
-    }
-  }
-
   ::selection {
     background-color: rgb(168 85 247 / 0.45);
     color: var(--color-text-primary);
