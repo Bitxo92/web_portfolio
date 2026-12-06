@@ -54,7 +54,7 @@ export function TechStackSection() {
         </Reveal>
 
         <div className="@container w-full">
-          <Reveal delay={0.12} distance={48} className={stage}>
+          <Reveal delay={0.12} distance={32} className={stage}>
             <MonitorRig
               tech={selected}
               className="z-0 h-[calc(331*var(--m))] self-center md:h-[calc(370*var(--m))] md:self-start lg:absolute lg:top-[calc(-25*var(--u))] lg:left-0 lg:h-auto"

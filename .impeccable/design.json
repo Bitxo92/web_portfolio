@@ -619,8 +619,8 @@
       },
       {
         "name": "scroll-reveal",
-        "value": "motion/react (LazyMotion domAnimation + m components); opacity 0 -> 1, y 32px (48px for the Tech Stack stage) -> 0, 0.7s cubic-bezier(0.22, 1, 0.36, 1), once at 20% in view; RevealGroup staggers children 0.09s",
-        "purpose": "Section content entering on scroll; MotionConfig reducedMotion=\"user\" drops the slide and keeps the fade."
+        "value": "motion/react (LazyMotion domAnimation + m components); opacity 0 -> 1 and a CSS transform translateY(24px) -> none (28px for the hero portrait and contact row, 32px for the Tech Stack stage), 1s cubic-bezier(0.33, 1, 0.68, 1), once at 20% in view; RevealGroup staggers children by 0.12s. The raw transform (not Motion's y) runs on the compositor via WAAPI, so it stays smooth while the main thread is busy.",
+        "purpose": "Section content entering on scroll; with reduced motion the slide distance is 0 and only the fade remains."
       },
       {
         "name": "reduced-motion",

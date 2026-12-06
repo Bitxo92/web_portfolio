@@ -27,7 +27,7 @@ export function ContactSection() {
         </Reveal>
 
         <div className="flex w-full flex-col items-center gap-6 lg:gap-[clamp(16px,3svh,28px)]">
-          <Reveal delay={0.1} distance={40} className="flex items-center gap-7 md:gap-14 lg:gap-16">
+          <Reveal delay={0.1} distance={28} className="flex items-center gap-7 md:gap-14 lg:gap-16">
             <ContactIllustration className="w-[200px] md:w-[272px] lg:w-[clamp(180px,calc((85svh-310px)*0.773),300px)]" />
             <SocialLinks direction="column" className="gap-5 md:gap-[26px]" size="adaptive" />
           </Reveal>

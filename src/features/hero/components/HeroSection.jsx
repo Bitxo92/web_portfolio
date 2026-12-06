@@ -61,7 +61,7 @@ export function HeroSection() {
           </div>
 
           <div className="contents lg:flex lg:flex-col lg:items-center lg:gap-7">
-            <Reveal delay={0.08} distance={40} className="order-2 my-2 md:my-0">
+            <Reveal delay={0.08} distance={28} className="order-2 my-2 md:my-0">
               <AvatarRing className="w-[208px] md:w-[clamp(240px,calc(100svh-810px),322px)] lg:w-[clamp(300px,calc(100svh-330px),468px)]" />
             </Reveal>
             <Reveal delay={0.4} className="order-6 mt-3.5 md:mt-[18px] lg:mt-0">
