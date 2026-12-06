@@ -7,7 +7,8 @@ const u = (n) => `calc(${n} * var(--u))`;
 
 /**
  * The tilted backlit keyboard. Sizes are Figma units × --u (set by the parent per breakpoint);
- * the parent also provides the perspective and the --kx/--ky offset.
+ * the parent also provides the perspective, the horizontal anchor --kleft (default: centred) and
+ * the --kx/--ky offset.
  */
 export function Keyboard({ selectedId, onSelect }) {
   const { setRef, handleKeyDown } = useKeyboardNavigation({
@@ -21,8 +22,9 @@ export function Keyboard({ selectedId, onSelect }) {
     <div
       role="group"
       aria-label="Tech stack keyboard. Use the arrow keys to move between technologies."
-      className="absolute top-1/2 left-1/2 [transform-style:preserve-3d]"
+      className="absolute top-1/2 [transform-style:preserve-3d]"
       style={{
+        left: "var(--kleft, 50%)",
         width: u(KEYBOARD.width),
         height: u(KEYBOARD.height),
         transform:

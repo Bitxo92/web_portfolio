@@ -19,6 +19,8 @@ colors:
   neon-cyan-core: "#ddfbff"
   neon-pink: "#ec4899"
   neon-pink-core: "#ffe0f0"
+  neon-terminal: "#2bff88"
+  neon-terminal-core: "#d6ffe5"
   tube-violet: "#b347ff"
   tube-cyan: "#00e1ff"
   tube-pink: "#ff2d95"
@@ -176,18 +178,18 @@ components:
 
 The site is a developer's portfolio lit like a synthwave night. Every page sits under one indigo-to-violet sky with blurred aurora light, a starfield and a violet perspective grid floor. Neon-tube lettering names him and each section. Nothing is lit from above: surfaces glow from inside, from a small, fixed set of neon tubes. The system was drawn in the user's Figma file (`O1B97AqVbP14FbtSiuTPYA`, "Neon Dusk" page and variable collection), and the code mirrors that collection's variables and effect styles one to one.
 
-Density is low and theatrical. Each section is a stage: a neon title centred over its own aurora, then a few large elements (portrait, keyboard, contact rows) with generous air between them. Copy is set plainly in Space Grotesk so that the neon is only ever the titles, the edges and the light. The site is dark only; there is no light theme (a binding brand commitment).
+Density is low and theatrical. Each section is a stage: a neon title centred over its own aurora, then a few large elements (portrait, monitor and keyboard, contact rows) with generous air between them. Copy is set plainly in Space Grotesk so that the neon is only ever the titles, the edges and the light. The site is dark only; there is no light theme (a binding brand commitment).
 
 **Key Characteristics:**
 - One night sky behind everything: gradient, aurora, starfield, grid floor.
-- Neon tubes in three colours, one job each: violet for identity and active state, cyan for labels and secondary actions, pink for the caret, the greeting and the primary gradient.
+- Neon tubes in three colours, one job each: violet for identity and active state, cyan for labels and secondary actions, pink for the caret, the greeting and the primary gradient. Terminal green is a fourth, scoped to the Tech Stack monitor screen.
 - Glow is built from layered, blurred, zero-offset shadows. Each layer is tighter and brighter towards the core.
 - Translucent glass surfaces with a hairline violet edge, never opaque panels.
 - Four self-hosted faces, each with its own job: Tilt Neon, Neonderthaw, Space Grotesk, VT323.
 
 ## Colors
 
-A near-black indigo night carries three saturated neon tubes and three channel-only brand neons. Every neon has a pale "core" tint for the lit glyph itself.
+A near-black indigo night carries three saturated neon tubes, one screen-only terminal green and three channel-only brand neons. Every neon has a pale "core" tint for the lit glyph itself.
 
 ### Primary
 - **Tube Violet** (`tube-violet`, with **Neon Violet** `neon-violet` and **Violet Core** `neon-violet-core`): the identity colour. It is used for the first name, the accent word of every section title, the logo, the active nav label and its indicator bar, the glass edge, and the About divider tube. Violet Core is the colour of the glyph; Tube Violet is the colour of its light.
@@ -202,17 +204,20 @@ A near-black indigo night carries three saturated neon tubes and three channel-o
 ### Channel Neons
 - **Email Coral** (`brand-email`/`-core`), **LinkedIn Blue** (`brand-linkedin`/`-core`), **GitHub Teal** (`brand-github`/`-core`): only on the email, LinkedIn and GitHub buttons and contact rows.
 
+### Screen Neon
+- **Terminal Green** (`neon-terminal`, with **Phosphor Core** `neon-terminal-core`; tube triplet `tube-terminal`): the machine voice of the Tech Stack monitor, and nothing else. It is used for the screen's phosphor glow, the dim prompt and tags (Terminal Green at 70%), the logo tile edge (35%) and fill (6%), the description (full strength, S terminal glow), the square block cursor and the green desk light under the stand. Phosphor Core is the colour of the lit name.
+
 ### Neutral
 - **Night Base** (`bg-base`): page floor, the last stop of the sky, body background, scrollbar track.
-- **Night Raised** (`bg-elevated`): base of the glass pill nav.
-- **Dusk Hairline** (`border-subtle`): mobile menu dividers, callout tile borders, scrollbar thumb.
+- **Night Raised** (`bg-elevated`): base of the glass pill nav, and the top of the monitor screen's gradient (Night Raised to Night Base).
+- **Dusk Hairline** (`border-subtle`): mobile menu dividers, the monitor bezel and stand edges, scrollbar thumb.
 - **Sky stops** (`sky-indigo`, `sky-violet`, `sky-midnight`, `sky-plum`, then `bg-base`): the vertical night gradient at 0 / 20 / 45 / 70 / 100%.
 - **Starlight** (`text-primary`): headings, white tube words, primary copy.
 - **Lavender Mist** (`text-secondary`): body copy, inactive nav links.
 - **Dim Lavender** (`text-muted`): terminal hints, channel labels, footer.
 
 ### Named Rules
-**The One Tube Per Job Rule.** Violet means identity or "you are here"; cyan means a label or a secondary action; pink means the greeting, the caret or the primary call. Don't add a fourth tube colour, and don't swap tube jobs for variety.
+**The One Tube Per Job Rule.** Violet means identity or "you are here"; cyan means a label or a secondary action; pink means the greeting, the caret or the primary call. Don't add a fourth tube colour, and don't swap tube jobs for variety. The one exception is Terminal Green, which lives only on the Tech Stack monitor screen (and the desk light that screen casts) as its machine voice; it never leaves that screen.
 
 **The Channel Colour Rule.** The coral, blue and teal brand neons belong only to the email, LinkedIn and GitHub controls. They never decorate anything else.
 
@@ -232,17 +237,18 @@ A near-black indigo night carries three saturated neon tubes and three channel-o
 - **Headline** (Tilt Neon 400, 40/44px on phones and 72/76px from tablet up, −1% tracking): section titles. The pattern is always a white tube word followed by a violet tube word ("About Me", "Tech Stack", "Let's Connect").
 - **Script** (Neonderthaw 400, 52 / 68 / 88px, rotated 4°): the pink "Hi, I'm" greeting only.
 - **Title** (Space Grotesk 700, 28/34px on phones, 40/46px for the About headline on tablet, 48/52px from tablet up elsewhere and on desktop, −1.5 to −2% tracking, soft white glow): in-section headlines under the neon title.
-- **Card Title** (Space Grotesk 500, 20/28px): service card headings from tablet up, the key callout name on tablet. On phones the service card title is 700 at 16/20px.
+- **Card Title** (Space Grotesk 500, 20/28px): service card headings from tablet up. On phones the service card title is 700 at 16/20px.
 - **Body Large** (Space Grotesk 400, 18/30px): hero and contact lede from tablet up.
 - **Body** (Space Grotesk 400, 16/26px, `text-secondary`): running copy. The hero lede is capped at 520–600px wide.
 - **Body Small** (Space Grotesk 400, 14/22px): service card copy, the About story on phones, the footer.
 - **Label** (Space Grotesk 500, 15/20px): desktop nav links. Button labels use the same family at 700, 16/20px.
 - **Terminal** (VT323 400, 18–22px, +0.02–0.04em tracking): the logo `<Portfolio />`, hints, channel labels and menu numbers. **Terminal Display** (VT323, 22 / 30 / 40px) is the typed `> role` line with its pink caret.
+- **Monitor screen** (VT323 throughout, sizes × `--m`; Compact on phones / Large from tablet): the prompt and tags at 16/18 / 18/20px in dim Terminal Green, the technology name at 32/32 / 40/44px in Phosphor Core with the M terminal glow, the description at 20/22 / 22/26px in Terminal Green with the S terminal glow. The layout is the same at every size.
 
 ### Named Rules
 **The Neon Is For Names Rule.** Tilt Neon and Neonderthaw set names and section titles only. Copy, buttons and cards stay in Space Grotesk.
 
-**The Prompt Voice Rule.** VT323 marks machine-voice text: the prompt, hints, channel labels and indices. It doesn't set sentences of copy.
+**The Prompt Voice Rule.** VT323 marks machine-voice text: the prompt, hints, channel labels and indices. It doesn't set sentences of copy, with one exception: the Tech Stack monitor screen is a terminal, so its entire content (prompt, name, tags and the two-sentence description) is VT323 output.
 
 ## Layout
 
@@ -254,7 +260,8 @@ The page is one centred column of full-bleed sections. The content container is 
 - **About split:** on phones the About block reads headline, story, then two equal-width capsule buttons side by side (10px gap), with the icons dropped. On tablet it becomes two columns: a 330px column with the headline and full-width stacked buttons, a 2px violet tube divider, then the story. Desktop widens the first column to 520px and sets the buttons inline.
 - **Hero scroll cue:** the VT323 "SCROLL" cue with its violet chevrons sits 22px above the hero's bottom edge from tablet (md) up. Phones don't show it.
 - **The sky is per section:** each section places its own two or three aurora lights behind its content (`-z-10`, `isolate`), each dimmed to 50–100% opacity to balance the section (Tech Stack pink at 50%, About violet at 60% and pink at 70%). The hero and contact sections end on the grid floor.
-- **Scaled scenes:** the 3D keyboard scales with one unit variable (`--u` = 0.42 / 0.86 / 1px), not with separate layouts.
+- **Scaled scenes:** the Tech Stack stage scales with two variables, not separate layouts. `--u` (px per keyboard unit) is capped at 0.42 / 0.86 / 1px on phone / tablet / desktop and shrinks further with the column width (container query) and the screen height, so the section fits one screen. `--m` (px per monitor design pixel) is `--u` ÷ 0.42 on phones and ÷ 0.86 on tablets; on desktop it is 1.174 × `--u`, growing up to 1.7 × `--u` on wide, short screens without reaching the keyboard.
+- **Tech Stack stage:** the monitor rig is on the left and the keyboard on the right at every breakpoint. On phones and tablets the monitor sits upper-left and the keyboard below, flush right, overlapping the rig so the stand base hides behind the keyboard's back edge. On desktop the keyboard sits flush right in front of the monitor's lower-right corner.
 - **Language length:** labels and layouts must fit the longer Spanish strings once EN/ES parity is built (a PRODUCT.md requirement).
 
 ## Elevation & Depth
@@ -263,10 +270,10 @@ Depth is light, not lift. Surfaces don't cast drop shadows upward. They emit lig
 
 ### Shadow Vocabulary
 - **Neon text XL** (`neon-text-xl-violet`, `neon-text-xl-white`; 5 layers, 3–96px): display and headline tubes.
-- **Neon text M** (`neon-text-m-pink`, `neon-text-m-cyan`; 4 layers, 2–36px): the greeting script and the terminal role line.
-- **Neon text S** (`neon-text-s-violet`, `-cyan`, `-white`; 3 layers, 2–14px): the logo, the active nav label, the outline button label, the About title.
+- **Neon text M** (`neon-text-m-pink`, `neon-text-m-cyan`, `neon-text-m-terminal`; 4 layers, 2–36px): the greeting script, the terminal role line and the monitor's technology name.
+- **Neon text S** (`neon-text-s-violet`, `-cyan`, `-terminal`, `-white`; 3 layers, 2–14px): the logo, the active nav label, the outline button label, the About title, the monitor's description.
 - **Soft glow text** (`glow-text-white`, `-cyan`, `-violet`; 3 layers, 3–34px): Space Grotesk headings and the mobile menu's active state.
-- **Tube glow** (`tube-glow` plus a `tube-<colour>` triplet: violet, cyan, pink, email, linkedin, github): an outer 22 / 8 / 2px halo plus a 6px inner glow, for every outlined neon object (buttons, icon tiles, indicator bars, the caret, the divider).
+- **Tube glow** (`tube-glow` plus a `tube-<colour>` triplet: violet, cyan, pink, terminal, email, linkedin, github): an outer 22 / 8 / 2px halo plus a 6px inner glow, for every outlined neon object (buttons, icon tiles, indicator bars, the caret, the divider).
 - **Icon glow** (`icon-glow` with a `tube-*` triplet): three stacked `drop-shadow` filters that follow the icon's stroke, not its box.
 - **Glass** (`glass-card`, `glass-pill`): `inset 0 1px 0` white at 10% as a top light, plus `0 24px 48px rgb(3 2 13 / 0.45)` ambient, with a 12px backdrop blur.
 
@@ -277,7 +284,7 @@ Depth is light, not lift. Surfaces don't cast drop shadows upward. They emit lig
 
 ## Shapes
 
-The shapes are soft and bent like tubing. Actions and the nav are full capsules (9999px). Containers have generous rounding that steps down with size: cards 22px, contact rows 18px, icon tiles 14–15px, callout tiles 10 / 14 / 20px by breakpoint. Indicator bars and the caret are 2px-rounded slivers, and the portrait is a circle. Edges are 1–2px lines: hairline violet on glass, 1.5–2px pale-core outlines on tubes. Clipping is circular (portrait) or follows the radius. Nothing has a sharp 0px corner except full-bleed sections.
+The shapes are soft and bent like tubing. Actions and the nav are full capsules (9999px). Containers have generous rounding that steps down with size: cards 22px, contact rows 18px, icon tiles 14–15px. The monitor scales its radii with `--m`: bezel 16 / 20px, screen 6 / 8px, logo tile 7 / 9px (Compact / Large), and the stand's base plate is an ellipse. Indicator bars and the caret are 2px-rounded slivers, and the portrait is a circle. Edges are 1–2px lines: hairline violet on glass, 1.5–2px pale-core outlines on tubes. Clipping is circular (portrait) or follows the radius. Nothing has a sharp 0px corner except full-bleed sections.
 
 ## Components
 
@@ -315,7 +322,14 @@ A centred Tilt Neon pair: a white tube word followed by a violet tube word. It i
 `PageBackground` (the five-stop gradient), `Aurora` (pre-blurred violet, cyan and pink SVG lights placed per section), `Starfield`, and `SynthwaveGrid` (a perspective floor that fades in from the top, with an optional pink-violet-cyan horizon line). The sky is built from static assets with no runtime particles, which keeps scrolling smooth.
 
 ### Backlit Keyboard (signature)
-The Tech Stack is a 3D keyboard of translucent keys. Each key has a brand-tinted under-glow at z 1, a skirt at z 6 and a cap at z 22. A pressed key sinks to z 10 with a 2px Starlight edge and a stronger glow. Keys use roving focus with arrow keys and show a 3px cyan focus ring. A key callout (an icon tile plus name and one-line client benefit) sits in the scene's lower-right corner and announces changes politely. The hint line reads "press a key" on fine pointers and "tap a key" on touch screens.
+The Tech Stack is a 3D keyboard of translucent keys. Each key has a brand-tinted under-glow at z 1, a skirt at z 6 and a cap at z 22. A pressed key sinks to z 10 with a 2px Starlight edge and a stronger glow. Keys use roving focus with arrow keys and show a 3px cyan focus ring. The selected key's entry prints on the Terminal Monitor beside it. The hint line reads "press a key" on fine pointers and "tap a key" on touch screens.
+
+### Terminal Monitor (signature)
+A flat-screen monitor on a stand, running a terminal that prints the selected technology. It is Compact on phones and Large from tablet up, with every size in monitor pixels × `--m`.
+- **Body:** a dark indigo bezel (`#0d0a24`) with a Dusk Hairline edge (1.25 / 1.5px) and a soft violet halo, a violet power LED (Violet Core with a violet tube glow) on the chin, and a neck and elliptical base plate in the same materials. The base plate lies on the keyboard's desk plane (48° tilt, same perspective), and a blurred Terminal Green ellipse on the desk is the screen's light falling there.
+- **Screen:** a Night Raised to Night Base gradient with a blurred green phosphor glow in the top-left corner and a diagonal white glass sheen (8% fading out by 45%).
+- **Content:** the dim prompt `~/stack$ cat <id>.md`, then a logo tile (green 35% edge, 6% fill) beside the VT323 name and dim tags (on one line; the tags wrap below only when a long name leaves no room), then the description, ending in a blinking square green block cursor (1em, 1.05s steps). On phones the screen widens to the column (capped at 400 design px) and the monitor is centred.
+- **Typing:** on each key press the command types (42ms per character), pauses 180ms for Enter, then the output streams in (9ms per character). The first run waits until the screen is half in view. Under reduced motion the finished entry shows at once. A visually hidden polite live region announces each entry once (name, tags, description) instead of letter by letter.
 
 ### Terminal Role Line
 A VT323 cyan `> role` line, typed by Typed.js, followed by a blinking pink tube caret (1.05s steps). With reduced motion, the first role is shown statically and the caret holds still.
@@ -328,13 +342,13 @@ A VT323 cyan `> role` line, typed by Typed.js, followed by a blinking pink tube 
 - **Do** draw neon glyphs in their core tint and let the saturated tube colour be the halo (The Lit Core Rule).
 - **Do** give each new section its own aurora lights behind the content, and keep the whole page on the one night gradient.
 - **Do** keep components in their feature folder (`src/features/<feature>/{components,hooks}` plus `<feature>.data.js`), and move only cross-feature UI and layout to `src/shared/{ui,layout}`.
-- **Do** respect `prefers-reduced-motion`: animations collapse to 0.01ms, typing stops, smooth scroll turns off.
+- **Do** respect `prefers-reduced-motion`: animations collapse to 0.01ms, typing stops (the monitor shows its entry at once), smooth scroll turns off, and the Motion scroll reveals (`Reveal`, `RevealGroup`) drop the slide and keep only the fade.
 - **Do** keep the global focus ring (2px Neon Cyan, 3px offset) visible on every interactive element.
 
 ### Don't:
 - **Don't** add a light theme or a light surface. Neon Dusk is dark only.
 - **Don't** use the email, LinkedIn or GitHub brand neons outside their own channel controls.
-- **Don't** introduce a fourth tube colour, or use cyan or pink for identity and active state.
+- **Don't** introduce a fourth tube colour, or use cyan or pink for identity and active state. Terminal Green is the one scoped exception: it stays on the Tech Stack monitor screen and its desk light.
 - **Don't** use opaque, flat panels or offset drop shadows. Containers are glass and glow from the core out.
 - **Don't** set copy, buttons or card text in Tilt Neon or Neonderthaw.
 - **Don't** add runtime particle or canvas backgrounds to the sky. The page once lagged from a particle background, and the sky is built from static layers.

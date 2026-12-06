@@ -34,7 +34,7 @@ OWN-WORLD:
 - **Glass cards:** white at 4%, 1px violet edge.
 - **Type:** Tilt Neon for neon titles, Neonderthaw for the greeting script, Space Grotesk for copy, VT323 for terminal labels.
 
-STORY: The visitor meets "Hi, I'm Alejandro Patiño" with a typing role line and his neon-ringed portrait, then reads what he does (About: headline, story, three service cards). They press keys on a backlit 3D Tech Stack keyboard to learn what each tool does for a client, then reach out by email, LinkedIn or GitHub in Let's Connect.
+STORY: The visitor meets "Hi, I'm Alejandro Patiño" with a typing role line and his neon-ringed portrait, then reads what he does (About: headline, story, three service cards). They press keys on a backlit 3D Tech Stack keyboard, and a flat-screen monitor beside it types out, terminal-style in green, what each tool is and what it does for a client. Then they reach out by email, LinkedIn or GitHub in Let's Connect.
 
 FIRST VIEWPORT: Desktop 1440×900.
 - **Nav:** a floating glass pill at the top.
