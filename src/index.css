@@ -7,10 +7,16 @@
 @import "./styles/tokens.css";
 
 @layer base {
+  /* The page scrolls without a visible scrollbar (wheel, touch, keys and the nav still work;
+     the nav's active link shows where you are). */
   html {
     scroll-behavior: smooth;
     background-color: var(--color-bg-base);
     color-scheme: dark;
+    scrollbar-width: none;
+  }
+  html::-webkit-scrollbar {
+    display: none;
   }
 
   body {
